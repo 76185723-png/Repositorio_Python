@@ -1,0 +1,59 @@
+# Haciendo uso de las listas
+my_list = [10, 1, 8, 3, 5] # Se crea la lista my_list con 5 elementos
+total = 0                  # Se crea una variable con el valor incial de 0
+
+for i in range(len(my_list)):  # Se hace un recorrido del 0 al 4 (5), indexando valores de la lista my_list (10, 1, 8, 3, 5)
+    total += my_list[i]         # Se declara la variable total, sumando a la misma variable, el valor de i de la lista
+
+print(total)                     # Se muestra el ultimo valor de total
+
+# El segundo aspecto del bucle for
+my_list = [10, 1, 8, 3, 5]
+total = 0
+
+for i in my_list:
+    total += i
+
+print(total)
+
+# intercanbio de valor de dos variables
+variable_1 = 10
+variable_2 = 15
+
+variable_1 = variable_2
+variable_2 = variable_1
+
+print(variable_1, variable_2)
+
+variable_1 = 10
+variable_2 = 15
+
+auxiliar = variable_1
+variable_1 = variable_2
+variable_2 = auxiliar
+
+
+print("valores intercambiados con un auxiliar:", variable_1, variable_2)
+
+#
+my_list = [10, 1, 8, 3, 5, 9, 4, 2, 6, 7, 11]
+length = len(my_list)
+for i in range(length // 2):
+    my_list[i], my_list[length - i - 1] = my_list[length - i - 1], my_list[i]
+
+print(my_list)
+
+# lab beatles
+beatles = []
+beatles.append("John Lennon")
+beatles.append("Paul McCartney")
+beatles.append("George Harrison")
+for i in range(2):
+    nuevo_miembro = input("Ingrese el nombre integrante: ")
+    beatles.append(nuevo_miembro)
+del beatles[-1]
+del beatles[-1]
+beatles.insert(0, "Ringo Starr")
+
+print("Los integrantes de los Beatles son:", len(beatles))
+print(beatles)
